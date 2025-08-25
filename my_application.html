@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Univen Housing Portal - Application</title>
+    <link rel="shortcut icon" href="/Assets/univen_logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin_dashboard_bg">
+    <nav class="nav_bar_container">
+        <div class="left_nav_menu">
+            <a href="home_page.html"><img src="Assets/univen_logo.png" alt="image not found"></a>
+            <div class="logo_header">
+                <h1 class="primary_header">
+                    Univen Housing Portal
+                </h1>
+                <h6 class="secondary_header">
+                    Welcome, admin@univen.ac.za
+                </h6>
+            </div>
+        </div>
+        <a href=""><button class="logout_btn nav_bar_login_btn"><i class="bi bi-box-arrow-right"></i> Logout</button></a>
+    </nav>
+
+    <ul class="admin_section_navigations">
+        <a href="admin_dashboard.html">
+            <li class="navigators">
+                Dashboard
+            </li>
+        </a>
+        <a href="browsing_house.html">
+            <li class="navigators">
+                Browse Housing
+            </li>
+        </a>
+        <a href="my_application.html">
+            <li class="Bnavigators">
+                My Application
+            </li>
+        </a>
+        <a href="profile.html">
+            <li class="navigators">
+                Profile
+            </li>
+        </a>
+    </ul>
+    <div class="section_wrapper">
+        <div class="my_application_view">
+            <div class="top_header_and_par">
+                <h2 class="header">
+                    My Housing Application
+                </h2>
+                <p class="subheader">
+                    Current application status and details
+                </p>
+            </div>
+            <div class="middle_information">
+                <i class="bi bi-file-earmark-text"></i>
+                <h3 class="application_sub">
+                    No Application Submitted
+                </h3>
+                <p>You haven't submitted a housing application yet.</p>
+                <a href="choose_res.html"><button>Start Housing Application <i class="bi bi-arrow-right"></i></button></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

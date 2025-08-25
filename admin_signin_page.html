@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Univen Housing Portal - Dashboard</title>
+    <link rel="shortcut icon" href="/Assets/univen_logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin_dashboard_bg">
+    <a href="home_page.html">
+        <p class="back_to_home_header">
+            <i class="bi bi-arrow-left"></i> Back to Home
+        </p>
+    </a>
+
+    <div class="singin_admin_up_form">
+        <a href="home_page.html"><img src="Assets/univen_logo.png" alt="image not found" class="form-logo"></a>
+        <h1 class="form_header">
+            Univen Housing Portal
+        </h1>
+        <p class="form_subheader">
+            Secure access to housing allocation system
+        </p>
+        <ul class="auth_navigator">
+            <a href="student_signin_page.html">
+                <li class=" navigator">
+                    <i class="bi bi-person"></i> Student
+                </li>
+            </a>
+            <li class="navigator_active navigator">
+                <i class="bi bi-lock"></i> Admin
+            </li>
+        </ul>
+        <div class="userfields_sign">
+            <label for="student_number" class="st_no_label">Admin Email</label><input type="text" class="student_input"
+                placeholder="admin@univen.ac.za">
+            <label for="student_number" class="st_no_label">Password</label><input type="password" class="student_input"
+                placeholder="Enter admin password">
+        </div>
+        <a href="admin_dashboard.html" class="form_submit_btn"><input type="button" value="Admin Sign In" class="sign_form_btn"></a>
+        <p class="short_note">
+            Demo credentials: <br>Student: 11234567 / password123 <br>Admin: admin@demo.com / admin123
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
